@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# ⚠️ 不希望被收录的路径
+# 搜索页、归档页、标签页是"功能页"，没有独立内容价值。
+# 收录它们会稀释权重，所以用 Disallow 排除。
+Disallow: /search/
+Disallow: /archives/
+Disallow: /tags/
+Disallow: /categories/
+Disallow: /series/
+Disallow: /page/
+
+# ⚠️ 站点地图：帮助爬虫发现所有文章
+Sitemap: https://weishi1079.top/sitemap.xml
